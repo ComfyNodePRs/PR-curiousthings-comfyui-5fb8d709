@@ -1,0 +1,33 @@
+{
+  "exitCode": 0,
+  "envelope": {
+    "apiVersion": 1,
+    "ok": true,
+    "data": {
+      "added": [
+        {
+          "id": 12,
+          "path": "C:\\ComfyUI\\output\\Imagent_00003_.png",
+          "addedAt": "2026-11-23T09:30:00Z",
+          "from": "cli"
+        }
+      ],
+      "already": [
+        {
+          "id": 11,
+          "path": "C:\\ComfyUI\\output\\Imagent_00002_.png",
+          "addedAt": "2026-11-23T09:12:00Z",
+          "from": "cli"
+        }
+      ],
+      "inWorkspace": [
+        {
+          "id": 4,
+          "path": "C:\\ComfyUI\\output\\Imagent_00001_.png"
+        }
+      ],
+      "notFiles": [],
+      "unsupported": []
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "exitCode": 3,
+  "envelope": {
+    "apiVersion": 1,
+    "ok": false,
+    "error": {
+      "code": "workspace_not_found",
+      "message": "There is no workspace named \"Mian\". Did you mean \"Main\"?",
+      "hint": "imagent-cli workspaces list",
+      "details": {
+        "kind": "workspace",
+        "name": "Mian",
+        "suggestions": [
+          "Main"
+        ]
+      }
+    }
+  }
+}
